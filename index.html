@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRWebpage</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0%;
+            padding: 0%;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /*background-color: rgb(226, 238, 240);*/
+            background-image: url(bg.jpg);
+            background-size: cover;
+            background-position: center;
+            height: 100dvh;
+            width: 100dvw;
+        }
+
+        .search {
+            /*background-color: rgb(150, 152, 160);*/
+            margin: 10px;
+            padding: 15px;
+            width: 400px;
+            height: 250px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            
+        }
+
+        .bar {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: white;
+            border-radius: 50px;
+            width: 85%;
+            padding: 5px;
+            font-size: 15px;
+            margin: 15px;
+
+        }
+
+        .search h1 {
+            font-size: 80px;
+            color: rgb(69, 72, 100);
+        }
+
+        .input {
+            border: none;
+            outline: none;
+            width: 75%;
+        }
+
+        .apps {
+            width: 90px;
+            height: 90px;
+            /*background-color: aqua;*/
+            margin: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            transition: 0.4s all ease;
+            cursor: pointer;
+        }
+
+        .apps:hover {
+            background-color: rgba(255, 255, 255, 0.103);
+            .menu{
+                color: white;
+            }
+        }
+
+        .circle {
+            width: 50px;
+            height: 50px;
+            background-color: white;
+            border-radius: 50%;
+        }
+
+        .apps p {
+            color: white;
+            margin-top: 10px;
+        }
+
+        .menu {
+            width: 100%;
+            text-align: end;
+            color: rgba(255, 255, 255, 0);
+           
+        }
+
+        .group {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        i{
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="search">
+            <h1 align="center">Google</h1>
+            <div class="bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <form class="input" action="https://www.google.com/search">
+                    <input class="input" type="text" name="q" placeholder="Search google or enter URL">
+                </form>
+                <i class="fa-solid fa-microphone"></i>
+                <i class="fa-solid fa-camera"></i>
+            </div>
+            <div class="group">
+                <div class="apps">
+                    <div class="menu">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>
+                    <div class="circle">
+                        <img src="whatsapp.jpeg" width="100%" class="circle" alt="">
+                    </div>
+                    <p>Whatsapp</p>
+                </div>
+
+                <div class="apps">
+                    <div class="menu">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>
+                    <div class="circle">
+                        <img src="insta.jpeg" width="100%" class="circle" alt="">
+                    </div>
+                    <p>Instagram</p>
+                </div>
+
+                <div class="apps">
+                    <div class="menu">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>
+                    <div class="circle">
+                        <img src="gmail.jpeg" width="100%" class="circle" alt="">
+                    </div>
+                    <p>Gmail</p>
+                </div>
+
+                <div class="apps">
+                    <div class="menu">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>
+                    <div class="circle">
+                        <img src="facebook.png" width="100%" class="circle" alt="">
+                    </div>
+                    <p>Facebbok</p>
+                </div>
+                <div class="apps">
+                    <div class="menu">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </div>
+                    <div class="circle">
+                        <img src="youtube.jpeg" width="100%" class="circle" alt="">
+                    </div>
+                    <p>Youtube</p>
+                </div>
+            </div>
+
+
+        </div>
+
+    </div>
+</body>
+
+</html>
